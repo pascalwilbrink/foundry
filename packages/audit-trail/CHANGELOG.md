@@ -1,5 +1,7 @@
 # Changelog
 
-## 1.0.0 - 2025-01-01
+## Unreleased
 
-- Initial release: activity recording, Eloquent queries, configuration, migration publishing, and pruning.
+- Support UUID and ULID actor/subject keys and index event names.
+- Standardize provider location and migration publishing.
+- Add tests for UUID actors and the published migration workflow.

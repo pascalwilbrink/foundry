@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Foundry\AuditTrail\Tests;
 
-use Foundry\AuditTrail\Providers\AuditTrailServiceProvider;
+use Foundry\AuditTrail\AuditTrailServiceProvider;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 use Orchestra\Testbench\TestCase as Orchestra;

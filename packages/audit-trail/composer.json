@@ -27,7 +27,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Foundry\\AuditTrail\\Providers\\AuditTrailServiceProvider"
+                "Foundry\\AuditTrail\\AuditTrailServiceProvider"
             ]
         }
     },
